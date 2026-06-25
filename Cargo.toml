@@ -1,0 +1,8 @@
+[package]
+name = "wasm_evil_repl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+wat = "1.252.0"
+wasmtime = "46.0.1"
